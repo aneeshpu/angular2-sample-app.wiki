@@ -1,6 +1,6 @@
 Welcome to the angular2-sample-app wiki!
 # What
-A sample app to show how to get started with es6 on the browser. This does nothing fancy and that is on purpose.
+A sample app to show how to get started with es6 on the browser. This does nothing fancy and that is on purpose. There are git tags for each commit that achieves a milestone. 
 # Why
 The current Javascript ecosystem is not very easy to get started with. There is a whole bunch of tools that you need to get something basic running on the browser and I could not find an easy working example that would help me get started. 
 #How
@@ -13,11 +13,7 @@ The current Javascript ecosystem is not very easy to get started with. There is 
 
 You should see Hello World with ES6!!! in your browser.
 
-
-
-
-
-
-
-
+#Git Tags
+1. es6_2_es5
+Shows a basic es6 to es5 transpiling using babel and webpack.
 
