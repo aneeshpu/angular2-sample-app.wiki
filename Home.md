@@ -14,6 +14,7 @@ The current Javascript ecosystem is not very easy to get started with. There is 
 You should see Hello World with ES6!!! in your browser.
 
 #Git Tags
-1. es6_2_es5
+##1. es6_2_es5
+
 Shows a basic es6 to es5 transpiling using babel and webpack.
 
